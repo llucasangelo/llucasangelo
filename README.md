@@ -103,7 +103,7 @@ I also write code. I build solutions that connect **hardware and software**: emb
 
 ## 📫 Let's connect
 
-- 💼 LinkedIn: [linkedin.com/in/lucasangelo-32051415b](https://www.linkedin.com/in/lucasangelo-32051415b)
+- 💼 LinkedIn: [linkedin.com/in/lucas-angelo-32051415b](https://www.linkedin.com/in/lucas-angelo-32051415b/)
 - ✉️ Email: [lucasangelo.eng@hotmail.com](mailto:lucasangelo.eng@hotmail.com)
 
 **Looking for:** remote and contractor-based projects in industrial electrical design, EPLAN engineering, electrical automation and embedded / IoT development.

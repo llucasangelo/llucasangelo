@@ -70,14 +70,30 @@ I also write code. I build solutions that connect **hardware and software**: emb
 
 ### ⚡ Electrical Engineering Projects
 
-> Being added. Each project will have a description, the tools used and drawings or screenshots (with client information removed).
+#### 🏭 CCM: Motor Control Center (MCC)
+
+Design of a Motor Control Center: electrical schematics, panel layout and the finished panel. **Tools:** EPLAN P8.
+
+| Project drawing | Finished panel | Finished panel |
+|---|---|---|
+| <img src="CCM/CCM_PROJ.png" alt="MCC electrical design" width="300"> | <img src="CCM/CCM1.jpeg" alt="MCC panel photo 1" width="300"> | <img src="CCM/CCM2.jpeg" alt="MCC panel photo 2" width="300"> |
+
+#### 💧 Sanepar: Water / wastewater treatment control panel
+
+Electrical project for a water and wastewater treatment application: design, documentation and the manufactured panel. **Tools:** EPLAN P8.
+
+<img src="Sanepar/Sanepar.png" alt="Sanepar project drawing" width="450">
+
+| Photo 1 | Photo 2 | Photo 3 |
+|---|---|---|
+| <img src="Sanepar/Sanepar1.jpeg" alt="Sanepar panel photo 1" width="300"> | <img src="Sanepar/Sanepar2.jpeg" alt="Sanepar panel photo 2" width="300"> | <img src="Sanepar/Sanepar3.jpeg" alt="Sanepar panel photo 3" width="300"> |
+
+#### 🔜 More projects coming soon
 
 | Project | Description | Tools |
 |---|---|---|
-| _Coming soon_ | Motor Control Center (MCC) design | EPLAN P8 |
 | _Coming soon_ | Low Voltage Switchboard design | EPLAN P8 / AutoCAD |
 | _Coming soon_ | Power factor correction capacitor bank | EPLAN P8 |
-| _Coming soon_ | Water / wastewater treatment control panel | EPLAN P8 |
 
 ---
 

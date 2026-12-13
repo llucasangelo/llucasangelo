@@ -34,7 +34,7 @@ Design of a Motor Control Center: electrical schematics, panel layout and the fi
 
 ### 💧 Sanepar: Water / wastewater treatment control panel
 
-Electrical project for a water and wastewater treatment application: design, documentation and the manufactured panel. **Tools:** EPLAN P8.
+Electrical project for a water and wastewater treatment application: design, documentation and the manufactured panel. **Tools:** AutoCAD.
 
 <img src="Sanepar/Sanepar.png" alt="Sanepar project drawing" width="450">
 

@@ -7,7 +7,7 @@
 
 I'm an Electrical Engineer with a **MBA in Project Management** and hands-on experience in industrial electrical design, automation and electrical panel development. For 4+ years I designed MCCs, LV switchboards, capacitor banks and control panels for industrial and water/wastewater applications, from schematics and material takeoffs to the documentation used by the manufacturing floor.
 
-I also write code. I build solutions that connect **hardware and software**: embedded firmware in C++, IoT devices integrated with web apps and voice assistants, and web applications with HTML, CSS, JavaScript and TypeScript. This GitHub is my **portfolio**: electrical engineering projects and programming projects in one place.
+I also write code. I build solutions that connect **hardware and software**: embedded firmware in C++, IoT devices integrated with web apps and voice assistants, and web applications with HTML, CSS, JavaScript and TypeScript. This GitHub is my **portfolio**: electrical engineering projects first, programming projects below.
 
 ---
 
@@ -19,6 +19,44 @@ I also write code. I build solutions that connect **hardware and software**: emb
 - **Industrial automation & control panels** (design, assembly and wiring)
 - **Water and wastewater treatment** electrical projects
 - **Technical documentation:** electrical diagrams, BOMs / material takeoffs, technical specifications
+
+---
+
+## ⚡ Electrical Engineering Projects
+
+### 🏭 CCM: Motor Control Center (MCC)
+
+Design of a Motor Control Center: electrical schematics, panel layout and the finished panel. **Tools:** EPLAN P8.
+
+| Project drawing | Finished panel | Finished panel |
+|---|---|---|
+| <img src="CCM/CCM_PROJ.png" alt="MCC electrical design" width="300"> | <img src="CCM/CCM1.jpeg" alt="MCC panel photo 1" width="300"> | <img src="CCM/CCM2.jpeg" alt="MCC panel photo 2" width="300"> |
+
+### 💧 Sanepar: Water / wastewater treatment control panel
+
+Electrical project for a water and wastewater treatment application: design, documentation and the manufactured panel. **Tools:** EPLAN P8.
+
+<img src="Sanepar/Sanepar.png" alt="Sanepar project drawing" width="450">
+
+| Photo 1 | Photo 2 | Photo 3 |
+|---|---|---|
+| <img src="Sanepar/Sanepar1.jpeg" alt="Sanepar panel photo 1" width="300"> | <img src="Sanepar/Sanepar2.jpeg" alt="Sanepar panel photo 2" width="300"> | <img src="Sanepar/Sanepar3.jpeg" alt="Sanepar panel photo 3" width="300"> |
+
+---
+
+## 💼 Experience
+
+- **Production Manager**, Mão Fort Porta Pallet's (2026 – present): production planning, team leadership, quality control and continuous improvement
+- **Electrical Design Engineer**, Engerey Painéis Elétricos (2022 – 2026): MCCs, LV switchboards, capacitor banks, automation panels, water/wastewater projects
+- **Electrical Engineering Assistant**, Megaengine Voltage Innovation (2021 – 2022): EPLAN projects, panel assembly and wiring, field installation
+
+## 🎓 Education & languages
+
+- **MBA in Project Management**, UNICURITIBA (2024)
+- **B.Sc. in Electrical and Electronic Engineering**, UNICURITIBA (2022)
+- **English:** Cambridge-certified · **Portuguese:** native
+
+---
 
 ## 💻 Programming & embedded
 
@@ -49,9 +87,7 @@ I also write code. I build solutions that connect **hardware and software**: emb
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
----
-
-## 📁 Portfolio
+## 📁 Programming Portfolio
 
 ### 🔌 IoT & Embedded Projects
 
@@ -67,47 +103,6 @@ I also write code. I build solutions that connect **hardware and software**: emb
 |---|---|---|
 | [HTML5-CSS3](https://github.com/llucasangelo/HTML5-CSS3) | My studies and exercises in HTML5 and CSS3. | HTML, CSS |
 | [Projeto-Android](https://github.com/llucasangelo/Projeto-Android) | Web page about the history of the Android logo. | HTML, CSS |
-
-### ⚡ Electrical Engineering Projects
-
-#### 🏭 CCM: Motor Control Center (MCC)
-
-Design of a Motor Control Center: electrical schematics, panel layout and the finished panel. **Tools:** EPLAN P8.
-
-| Project drawing | Finished panel | Finished panel |
-|---|---|---|
-| <img src="CCM/CCM_PROJ.png" alt="MCC electrical design" width="300"> | <img src="CCM/CCM1.jpeg" alt="MCC panel photo 1" width="300"> | <img src="CCM/CCM2.jpeg" alt="MCC panel photo 2" width="300"> |
-
-#### 💧 Sanepar: Water / wastewater treatment control panel
-
-Electrical project for a water and wastewater treatment application: design, documentation and the manufactured panel. **Tools:** EPLAN P8.
-
-<img src="Sanepar/Sanepar.png" alt="Sanepar project drawing" width="450">
-
-| Photo 1 | Photo 2 | Photo 3 |
-|---|---|---|
-| <img src="Sanepar/Sanepar1.jpeg" alt="Sanepar panel photo 1" width="300"> | <img src="Sanepar/Sanepar2.jpeg" alt="Sanepar panel photo 2" width="300"> | <img src="Sanepar/Sanepar3.jpeg" alt="Sanepar panel photo 3" width="300"> |
-
-#### 🔜 More projects coming soon
-
-| Project | Description | Tools |
-|---|---|---|
-| _Coming soon_ | Low Voltage Switchboard design | EPLAN P8 / AutoCAD |
-| _Coming soon_ | Power factor correction capacitor bank | EPLAN P8 |
-
----
-
-## 💼 Experience
-
-- **Production Manager**, Mão Fort Porta Pallet's (2026 – present): production planning, team leadership, quality control and continuous improvement
-- **Electrical Design Engineer**, Engerey Painéis Elétricos (2022 – 2026): MCCs, LV switchboards, capacitor banks, automation panels, water/wastewater projects
-- **Electrical Engineering Assistant**, Megaengine Voltage Innovation (2021 – 2022): EPLAN projects, panel assembly and wiring, field installation
-
-## 🎓 Education & languages
-
-- **MBA in Project Management**, UNICURITIBA (2024)
-- **B.Sc. in Electrical and Electronic Engineering**, UNICURITIBA (2022)
-- **English:** Cambridge-certified · **Portuguese:** native
 
 ---
 

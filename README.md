@@ -114,7 +114,7 @@ Electrical project for a water and wastewater treatment application: design, doc
 
 ## 📫 Let's connect
 
-- 💼 LinkedIn: [linkedin.com/in/lucas-angelo-32051415b](https://www.linkedin.com/in/llucasangelo/)
+- 💼 LinkedIn: [linkedin.com/in/llucasangelo](https://www.linkedin.com/in/llucasangelo/)
 - ✉️ Email: [lucasangelo.eng@hotmail.com](mailto:lucasangelo.eng@hotmail.com)
 
 **Looking for:** remote and contractor-based projects in industrial electrical design, EPLAN engineering, electrical automation and embedded / IoT development.
